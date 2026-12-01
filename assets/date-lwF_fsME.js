@@ -1,0 +1,1 @@
+function m(e){const r=/^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(e.trim());if(!r)return e;const[,n,a,t]=r;return new Date(Number(n),Number(a)-1,t?Number(t):1).toLocaleDateString("en-US",{year:"numeric",month:"short",...t?{day:"numeric"}:{}})}export{m as f};
